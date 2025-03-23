@@ -8,4 +8,4 @@ OpenISL provides an agent based modeling approach of the co-simulation.
 
 OpenISL is a combination of independent synchronization nodes.  
 
-<img src="https://github.com/user-attachments/assets/0006c82d-d8ee-4550-b94d-4fa1b9360dbe" height=50>  
+<img src="https://github.com/user-attachments/assets/0006c82d-d8ee-4550-b94d-4fa1b9360dbe" height=150>  

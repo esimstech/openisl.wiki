@@ -4,14 +4,14 @@ Welcome to the OpenISL wiki!
 Below are the topics covered by the wiki.
 
 # Introduction
-[How OpenISL works]()
-[Use cases]
+- [How OpenISL works]()
+- [Use cases]()
 
 # API
-[Overview of the C++ API]()
-[The JAVA API]()
-[The C# API]()
-[The Python API]()
+- [Overview of the C++ API]()
+- [The JAVA API]()
+- [The C# API]()
+- [The Python API]()
 
 # Examples
-[Tokens example]
+- [Tokens example]()

@@ -13,3 +13,4 @@ Welcome to the OpenISL wiki!
 
 # Examples
 - [Tokens example](https://github.com/esimstech/openisl/wiki/Tokens-example)
+- [Robot Arm demo](https://github.com/esimstech/openisl-robot-demo)

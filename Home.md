@@ -13,7 +13,7 @@ Welcome to the OpenISL wiki!
 
 # Connect OpenISL
 - [Connect OpenISL with Simulink](https://github.com/esimstech/openisl/wiki/Connect-OpenISL-with-Simulink)
-- [Connect OpenISL with OpenModelica](https://github.com/esimstech/openisl/wiki/Connect-OpenISL-with-Modelica)
+- [Connect OpenISL with OpenModelica](https://github.com/esimstech/openisl/wiki/Connect-OpenISL-with-OpenModelica)
 
 # Examples
 - [Tokens example](https://github.com/esimstech/openisl/wiki/Tokens-example)

@@ -43,7 +43,7 @@ The OpenISL Simulink library is divided in 2 folders corresponding to 2 differen
 
     * `isl_output`: 
         * Parameter `Set step size`: If the parameter is enabled, the parameter `Step size` must be set. If not enabled, the step size will be computed by Simulink.
-        * Parameter `Step size` (only displayed if the parameter above is enabled): The step size is the period used to synchronize the input. 
+        * Parameter `Step size` (only displayed if the parameter above is enabled): The step size is the period used to synchronize the output. 
         * Parameter `Initial step`: The initial step is used to set a fixed step of synchronization with OpenISL at the beginning of the simulation.
         * The name of the block must be set, and must be the same at the identifier defined in the OpenISL XML configuration file.
 

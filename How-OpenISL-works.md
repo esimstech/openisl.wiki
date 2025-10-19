@@ -58,7 +58,7 @@ The first block named `Information` described the instance:
 ```
 
 The XML tag `Cosimulation` described how to connect the model simulation with OpenISL:
-* `session`: is the identifier of the OpenISL session. It must be the same for all simulated models which want to exchange with this model. Multiple OpenISL session can run in parallel.
+* `session`: is the identifier of the OpenISL session. It must be the same for all simulated models which want to exchange with this model. Multiple OpenISL sessions can run in parallel.
 * `starttime`: is the start time of the simulation.
 * `endtime`: is the end time of the simulation.
 * `stepsize`: is the synchronisation step time used to exchange data with other connected models.

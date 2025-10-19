@@ -11,6 +11,11 @@ Welcome to the OpenISL wiki!
 - [The C# API](https://github.com/esimstech/openisl/wiki/The-C%23-API)
 - [The Python API](https://github.com/esimstech/openisl/wiki/The-Python-API)
 
+# Connect OpenISL
+- [Connect OpenISL with Simulink](https://github.com/esimstech/openisl/wiki/Connect-OpenISL-with-Simulink)
+- [Connect OpenISL with OpenModelica](https://github.com/esimstech/openisl/wiki/Connect-OpenISL-with-Modelica)
+
 # Examples
 - [Tokens example](https://github.com/esimstech/openisl/wiki/Tokens-example)
+- [Simulink / OpenModelica](https://github.com/esimstech/openisl-examples/Simulink-OpenModelica)
 - [Robot Arm demo](https://github.com/esimstech/openisl-robot-demo)

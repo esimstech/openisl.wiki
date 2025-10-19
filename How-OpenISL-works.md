@@ -24,7 +24,7 @@ The synchronisation is the complex part of the OpenISL core. It allows different
     <img width="409" height="403" alt="simulink_01" src="https://github.com/user-attachments/assets/d7c92314-a594-4160-b787-fc18fe408907" />
 
 2. Build the OpenISL XML configuration file. To summarize, this file contains a description of the black box: simulation environment, plus the model, plus the connectors (links to model variables) shared on the OpenISL core. The section below explains how build this configuration file.
-3. Prepare the scripts to run the different simulations involved in the co-simulation. For more information on this topic, open an example available in the project: [OpenISL examples](hhttps://github.com/esimstech/openisl-examples).
+3. Prepare the scripts to run the different simulations involved in the co-simulation. For more information on this topic, open an example available in the project: [OpenISL examples](https://github.com/esimstech/openisl-examples).
 
 # Build the XML configuration file
 
